@@ -298,3 +298,4 @@ zsdoc/data
 
 # Project Specific Ignores
 packages/secrets
+packages/work
