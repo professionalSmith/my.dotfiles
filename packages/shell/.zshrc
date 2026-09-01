@@ -8,4 +8,5 @@
 source $HOME/.dotfiles/apps/apps.sh
 source $HOME/.dotfiles/zshrc.sh
 conda activate virtualsys
+eval "$(starship init zsh)"
 # Integrate lines past this line.
