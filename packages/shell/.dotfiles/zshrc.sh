@@ -36,5 +36,6 @@ HIST_STAMPS=""
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 # Consider plugins: terraform, vagrant
+
+plugins=(aws gh extract helm kubectl minikube nvm)
 source $ZSH/oh-my-zsh.sh
-plugins=(aws gh extract helm kubectl minikube nvm uv)

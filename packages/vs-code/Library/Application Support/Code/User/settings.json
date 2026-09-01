@@ -19,23 +19,38 @@
         "affordances",
         "Aladeen",
         "asciinema",
+        "awsglue",
         "bashate",
         "blocksort",
+        "clickdb",
         "commitizen",
         "Crabviz",
+        "cursorclass",
+        "daemonized",
+        "datacore",
+        "datalake",
         "direnv",
         "Ghostty",
+        "gids",
+        "hostnames",
+        "imds",
+        "Inferentia",
         "ipyndb",
+        "karpenter",
+        "nodeclass",
+        "nodepool",
         "noqa",
         "nvitr",
+        "postajob",
         "shellcheck",
+        "sociotechnical",
+        "Trainium",
         "virtualsys",
         "Yazi"
     ],
     "[markdown]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
-    "chat.viewSessions.orientation": "stacked",
     "terminal.integrated.inheritEnv": false,
     "editor.rulers": [80, 100],
     "editor.columnSelection": false,
@@ -53,12 +68,12 @@
                 "cmd": "shfmt --write ${file}"
             },
             {
-                "match": ".*\\.(yml|yaml)",
+                "match": ".*\\.(json|jsonnet)",
                 "cmd": "prettier -w ${file}"
             },
             {
-                "match": ".*\\.(json|jsonnet)",
-                "cmd": "prettier -w ${file}"
+                "match": ".*.tf",
+                "cmd": "terraform fmt ${file}"
             }
         ]
     },
@@ -66,5 +81,54 @@
     "gitlens.hovers.enabled": false,
     "[jsonnet]": {
         "editor.defaultFormatter": "Grafana.vscode-jsonnet"
-    }
+    },
+    "terminal.integrated.allowedLinkSchemes": [
+        "file",
+        "http",
+        "https",
+        "mailto",
+        "vscode",
+        "vscode-insiders",
+        "docker-desktop"
+    ],
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "[plaintext]": {
+        "editor.defaultFormatter": "1nVitr0.blocksort"
+    },
+    "[toml]": {
+        "editor.defaultFormatter": "tamasfe.even-better-toml"
+    },
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "[terraform]": {
+        "editor.defaultFormatter": "hashicorp.terraform"
+    },
+    "telemetry.telemetryLevel": "off",
+
+    "plantuml.java": "/opt/homebrew/bin/plantuml",
+    "[plantuml]": {
+        "editor.defaultFormatter": "jebbs.plantuml"
+    },
+    "azureTerraform.survey": {
+        "surveyPromptDate": "2026-04-17T17:38:00.806Z",
+        "surveyPromptIgnoredCount": 0
+    },
+    "[makefile]": {
+        "editor.defaultFormatter": "eshojaei.mbake-makefile-formatter"
+    },
+    "yaml.disableSchemaDetection": [
+        "**/.github/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yml",
+        "**/.forgejo/workflows/*.yaml"
+    ],
+    "aws.telemetry": false,
+    "python.defaultInterpreterPath": "/opt/homebrew/Caskroom/miniconda/base/envs/virtualsys",
+    "chat.viewSessions.orientation": "stacked",
+    "claudeCode.preferredLocation": "panel"
 }
