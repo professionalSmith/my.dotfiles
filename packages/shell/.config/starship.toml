@@ -1,23 +1,24 @@
 # ~/.config/starship.toml
 
-format = "\n$aws $fill $kubernetes $fill $terraform $fill $conda $fill $git_branch $git_status $git_state \n$character"
+format = "\n<$fill$aws($fill$kubernetes)($fill$terraform)($fill$conda)($fill$git_branch$git_status)($fill$direnv)$fill>\n$character"
+
 right_format = "$directory"
 add_newline = false
 
 [aws]
 disabled = false
-format = '[$symbol($profile )(\($duration\) )]($style)'
+format = ' [$symbol($profile)(\($duration\))]($style) '
 style = 'green bold'
 symbol = ' '
 
 [character]
 disabled = false
-error_symbol = '[➜](red)   '
-success_symbol = '[➜](white)   '
+error_symbol = '[➜](red)'
+success_symbol = '[➜](white)'
 
 [conda]
 disabled = false
-format = '[$symbol($environment )]($style)'
+format = ' [$symbol($environment)]($style) '
 style = 'green bold'
 symbol = ' '
 
@@ -28,40 +29,37 @@ style = 'white bold'
 truncate_to_repo = false
 truncation_length = 0
 
-[git_branch]
+[direnv]
 disabled = false
-format = '[$symbol()$branch]($style) '
-style = 'green bold'
-symbol = '󰊢 '
-
-[git_status]
-ahead = 'a'
-behind = 'b'
-conflicted = 'c'
-deleted = 'd'
-disabled = false
-diverged = ''
-modified = 'm'
-renamed = 'r'
-staged = 's'
-stashed = ''
-style = 'red bold'
-untracked = 'u'
-up_to_date = ''
-
-[kubernetes]
-disabled = false
-format = '[$symbol($context )(\($namespace\) )]($style)'
-style = 'green bold'
-symbol = '󱃾 '
-
-[terraform]
-disabled = false
-format = '[$symbol($workspace)]($style) '
-style = 'green bold'
-symbol = '󱁢 '
+symbol = '󰌗 '
+format = ' [$symbol($loaded)]($style) '
+style = 'green'
+loaded_msg = '.envrc'
 
 [fill]
 disabled = false
 style = 'white bold'
 symbol = '-'
+
+[git_branch]
+disabled = false
+format = ' [$symbol()$branch]($style)'
+style = 'green bold'
+symbol = '󰊢 '
+
+[git_status]
+disabled = false
+format = '\([$all_status]($style)\) '
+style = 'red bold'
+
+[kubernetes]
+disabled = false
+format = ' [$symbol($context)(\($namespace\))]($style) '
+style = 'green bold'
+symbol = '󱃾 '
+
+[terraform]
+disabled = false
+format = ' [$symbol($workspace)]($style) '
+style = 'green bold'
+symbol = '󱁢 '
