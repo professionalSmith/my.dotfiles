@@ -17,3 +17,6 @@ quote_type = single
 
 [*.md]
 trim_trailing_whitespace = false
+
+[{Makefile,*.mk}]
+indent_style = tab
