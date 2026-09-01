@@ -1,0 +1,60 @@
+# ~/.config/starship.toml
+
+format = "\n$aws $fill $kubernetes $fill $terraform $fill $conda $fill $git_branch $git_status $git_state \n$character"
+right_format = "$directory"
+add_newline = false
+
+[aws]
+format = '[$symbol($profile )(\($duration\) )]($style)'
+style = 'green bold'
+symbol = ' '
+
+[character]
+success_symbol = '[➜](white)   '
+error_symbol = '[➜](red)   '
+
+[conda]
+format = '[$symbol($environment )]($style)'
+symbol = ' '
+style = 'green bold'
+
+[directory]
+style = 'white bold'
+format = '[$path]($style)'
+truncation_length = 0
+truncate_to_repo = false
+
+[git_branch]
+symbol = ' '
+format = '[$symbol()$branch]($style) '
+style = 'green bold'
+
+[git_status]
+style = 'red bold'
+conflicted = 'c'
+ahead = 'a'
+behind = 'b'
+diverged = ''
+up_to_date = ''
+untracked = 'u'
+stashed = ''
+modified = 'm'
+staged = 's'
+renamed = 'r'
+deleted = 'd'
+
+[kubernetes]
+symbol = '󱃾 '
+style = 'green bold'
+format = '[$symbol($context )(\($namespace\) )]($style)'
+disabled = false
+
+[terraform]
+format = '[$symbol($workspace)]($style) '
+style = 'green bold'
+symbol = '󱁢 '
+disabled = false
+
+[fill]
+symbol = '-'
+style = 'white bold'
