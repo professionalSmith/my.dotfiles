@@ -5,56 +5,63 @@ right_format = "$directory"
 add_newline = false
 
 [aws]
+disabled = false
 format = '[$symbol($profile )(\($duration\) )]($style)'
 style = 'green bold'
 symbol = ' '
 
 [character]
-success_symbol = '[➜](white)   '
+disabled = false
 error_symbol = '[➜](red)   '
+success_symbol = '[➜](white)   '
 
 [conda]
+disabled = false
 format = '[$symbol($environment )]($style)'
-symbol = ' '
 style = 'green bold'
+symbol = ' '
 
 [directory]
-style = 'white bold'
+disabled = false
 format = '[$path]($style)'
-truncation_length = 0
+style = 'white bold'
 truncate_to_repo = false
+truncation_length = 0
 
 [git_branch]
-symbol = ' '
+disabled = false
 format = '[$symbol()$branch]($style) '
 style = 'green bold'
+symbol = '󰊢 '
 
 [git_status]
-style = 'red bold'
-conflicted = 'c'
 ahead = 'a'
 behind = 'b'
-diverged = ''
-up_to_date = ''
-untracked = 'u'
-stashed = ''
-modified = 'm'
-staged = 's'
-renamed = 'r'
+conflicted = 'c'
 deleted = 'd'
+disabled = false
+diverged = ''
+modified = 'm'
+renamed = 'r'
+staged = 's'
+stashed = ''
+style = 'red bold'
+untracked = 'u'
+up_to_date = ''
 
 [kubernetes]
-symbol = '󱃾 '
-style = 'green bold'
-format = '[$symbol($context )(\($namespace\) )]($style)'
 disabled = false
+format = '[$symbol($context )(\($namespace\) )]($style)'
+style = 'green bold'
+symbol = '󱃾 '
 
 [terraform]
+disabled = false
 format = '[$symbol($workspace)]($style) '
 style = 'green bold'
 symbol = '󱁢 '
-disabled = false
 
 [fill]
-symbol = '-'
+disabled = false
 style = 'white bold'
+symbol = '-'
