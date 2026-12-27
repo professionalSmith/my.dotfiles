@@ -1,7 +1,6 @@
 # ~/.config/starship.toml
 
-format = "\n<$fill$aws($fill$kubernetes)($fill$terraform)($fill$conda)($fill$git_branch$git_status)($fill$direnv)$fill>\n$character"
-
+format = "\n<$fill$aws$fill$kubernetes($fill$terraform)($fill$conda)($fill$python)($fill$git_branch$git_status)($fill$direnv)$fill>\n  $character"
 right_format = "$directory"
 add_newline = false
 
@@ -57,6 +56,12 @@ disabled = false
 format = ' [$symbol($context)(\($namespace\))]($style) '
 style = 'green bold'
 symbol = '󱃾 '
+
+[python]
+disabled = false
+format = ' [$symbol($version (/ $virtualenv))]($style) '
+style = 'green bold'
+symbol = ' '
 
 [terraform]
 disabled = false
