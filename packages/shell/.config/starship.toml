@@ -13,8 +13,8 @@ symbol = ' '
 
 [character]
 disabled = false
-error_symbol = '[➜](red)'
-success_symbol = '[➜](white)'
+error_symbol = '[➜](red bold)'
+success_symbol = '[➜](green bold)'
 
 [conda]
 disabled = false
