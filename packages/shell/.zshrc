@@ -10,3 +10,7 @@ source $HOME/.dotfiles/zshrc.sh
 conda activate virtualsys
 eval "$(starship init zsh)"
 # Integrate lines past this line.
+
+fpath+=~/.zfunc; autoload -Uz compinit; compinit
+
+zstyle ':completion:*' menu select
