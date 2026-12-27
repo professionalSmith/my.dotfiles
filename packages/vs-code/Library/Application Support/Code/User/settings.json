@@ -138,5 +138,6 @@
     },
     "[html]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
-    }
+    },
+    "update.showReleaseNotes": false
 }
