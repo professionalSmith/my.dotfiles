@@ -33,7 +33,7 @@ truncation_length = 0
 disabled = false
 symbol = '󰌗 '
 format = ' [$symbol($loaded)]($style) '
-style = 'green'
+style = 'green bold'
 loaded_msg = '.envrc'
 
 [fill]
