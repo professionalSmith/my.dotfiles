@@ -132,5 +132,11 @@
     "chat.viewSessions.orientation": "stacked",
     "claudeCode.preferredLocation": "panel",
     "extensions.autoUpdate": "off",
-    "extensions.autoCheckUpdates": false
+    "extensions.autoCheckUpdates": false,
+    "[github-actions-workflow]": {
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }
 }
