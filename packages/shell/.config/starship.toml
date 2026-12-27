@@ -7,7 +7,7 @@ add_newline = false
 
 [aws]
 disabled = false
-format = ' [$symbol($profile)(\($duration\))]($style) '
+format = ' [$symbol($profile)(\($region\))(\($duration\))]($style) '
 style = 'green bold'
 symbol = ' '
 
