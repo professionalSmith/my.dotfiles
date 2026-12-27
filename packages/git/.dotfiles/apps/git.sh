@@ -9,3 +9,17 @@ alias git-log-search='git-log --grep'
 function git-ignores() {
     curl -sL "https://www.toptal.com/developers/gitignore/api/$@"
 }
+
+function git-remove-file-from-latest-commit() {
+    local file="$1"
+    git reset HEAD "$file"
+    git commit --amend --no-edit
+}
+
+function git-remove-previous-commit-keep-changes() {
+    git reset HEAD~1
+}
+
+function git-remove-previous-commit-discard-changes() {
+    git reset --hard HEAD~1
+}
