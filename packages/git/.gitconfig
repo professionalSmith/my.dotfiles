@@ -49,5 +49,7 @@
 [pull]
 	rebase = true
 [user]
-    name = David Smith
-    email = 3581358+professionalSmith@users.noreply.github.com
+	name = David Smith
+	email = 3581358+professionalSmith@users.noreply.github.com
+[fetch]
+	prune = false
