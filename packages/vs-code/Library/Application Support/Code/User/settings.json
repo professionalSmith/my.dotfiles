@@ -130,5 +130,7 @@
     "aws.telemetry": false,
     "python.defaultInterpreterPath": "/opt/homebrew/Caskroom/miniconda/base/envs/virtualsys",
     "chat.viewSessions.orientation": "stacked",
-    "claudeCode.preferredLocation": "panel"
+    "claudeCode.preferredLocation": "panel",
+    "extensions.autoUpdate": "off",
+    "extensions.autoCheckUpdates": false
 }
