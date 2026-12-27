@@ -1,3 +1,5 @@
+export GITHUB_PERSONAL_ACCESS_TOKEN="$(gh auth token)"
+
 alias git-ignored="micro $HOME/.gitignore"
 alias git-log-feat='git-log --grep="feat"'
 alias git-log-break='git-log --grep="break"'
