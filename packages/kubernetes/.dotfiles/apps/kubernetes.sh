@@ -60,3 +60,6 @@ alias ktaint='kubectl taint'
 alias ktop='kubectl top'
 alias kuncord='kubectl uncordon'
 alias kversion='kubectl version'
+
+alias hf-apply="helmfile apply -f "
+alias hf-template="helmfile template -f "
