@@ -16,15 +16,19 @@ repos:
       - id: trailing-whitespace
         exclude: '^CHANGELOG.md$'
 
+  # CLAUDE.md is skipped by the markdown hooks: the AWS Agent Toolkit writes and
+  # rewrites its block, and reformatting it changes its meaning.
   - repo: https://github.com/kaechele/pre-commit-mirror-prettier
     rev: v3.7.4
     hooks:
       - id: prettier
+        exclude: '^packages/agents/\.claude/CLAUDE\.md$'
 
   - repo: https://github.com/markdownlint/markdownlint
     rev: v0.15.0
     hooks:
       - id: markdownlint
+        exclude: '^packages/agents/\.claude/CLAUDE\.md$'
 
   - repo: https://github.com/mrtazz/checkmake
     rev: 0.2.2
@@ -35,7 +39,9 @@ repos:
     rev: v0.0.195
     hooks:
       - id: rumdl
+        exclude: '^packages/agents/\.claude/CLAUDE\.md$'
       - id: rumdl-fmt
+        exclude: '^packages/agents/\.claude/CLAUDE\.md$'
 
   - repo: https://github.com/scop/pre-commit-shfmt
     rev: v3.12.0-2
